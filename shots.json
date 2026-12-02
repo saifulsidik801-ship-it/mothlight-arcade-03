@@ -1,0 +1,24 @@
+{
+  "shots": [
+    {
+      "file": "1-title.jpg",
+      "label": "Title \u2014 choose your moth, 6 groves, 8 bosses, last run",
+      "shot": "title"
+    },
+    {
+      "file": "2-play.jpg",
+      "label": "Wave 3 frenzy \u2014 13 foes, bullet hell, combo x11, graze",
+      "shot": "play"
+    },
+    {
+      "file": "3-boss.jpg",
+      "label": "Boss: Thorn Queen \u2014 812/1,500 HP, 11-bullet thorn-fan, minions",
+      "shot": "boss"
+    },
+    {
+      "file": "4-gameover.jpg",
+      "label": "Game over \u2014 final score 7,925, medals, wave history, next run",
+      "shot": "over"
+    }
+  ]
+}
